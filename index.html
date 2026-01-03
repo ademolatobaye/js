@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+</head>
+<body>
+
+    <script type="text/javascript">
+
+        // alert("Welcome to JavaScript");
+        // document.write("Welcome to JavaScript");
+        // let name = ("Omomeji Ademola");
+        // // alert (name);
+        // let num1 = 35;
+        // let num2 = "100";
+        // let result = num1 + Number (num2);
+        // alert(result); 
+
+        let num1 = prompt("enter first value");
+        let num2 = prompt("enter second value");
+        let result = (Number (num1) + Number (num2));
+        alert (result);
+
+        let fullname = prompt ("enter your fullname");
+        let accountbalance = prompt("enter account balance");
+        let withdrawal = prompt("enter amount to withdraw");
+        let newbal = Number (accountbalance) + Number(withdrawal);
+        
+        alert (`Dear ${fullname}, your account was debited with 
+N${withdrawal}. Your new balance is ${newbal}. Thanks!`);
+
+
+    </script>
+    
+</body>
+</html>
